@@ -1,4 +1,4 @@
-Prowler 5.50.0 (You are running the latest version, yay!)
+Prowler 5.54.0
 [aisearch_service_not_publicly_accessible] AI Search service has public network access disabled - aisearch [high]
 [aiservices_account_diagnostic_logging_enabled] AI services account sends audit logs through a diagnostic setting - aiservices [medium]
 [aiservices_account_encrypted_with_cmk] AI services account is encrypted with a customer-managed key - aiservices [medium]
@@ -12,7 +12,9 @@ Prowler 5.50.0 (You are running the latest version, yay!)
 [aks_cluster_auto_upgrade_enabled] AKS cluster has automatic upgrade enabled - aks [medium]
 [aks_cluster_azure_monitor_enabled] AKS cluster has Azure Monitor metrics enabled - aks [medium]
 [aks_cluster_defender_enabled] AKS cluster has Microsoft Defender security profile enabled - aks [high]
+[aks_cluster_kms_cmk_encryption_enabled] AKS cluster encrypts Kubernetes secrets in etcd with a customer-managed Key Vault key - aks [medium]
 [aks_cluster_local_accounts_disabled] AKS cluster has local accounts disabled - aks [high]
+[aks_cluster_node_os_upgrade_channel_enabled] AKS cluster has a managed node OS auto-upgrade channel enabled - aks [medium]
 [aks_cluster_rbac_enabled] AKS cluster has RBAC enabled - aks [high]
 [aks_clusters_created_with_private_nodes] AKS cluster nodes do not have public IP addresses - aks [high]
 [aks_clusters_public_access_disabled] AKS cluster has a private endpoint and node public access is disabled - aks [high]
@@ -34,10 +36,12 @@ Prowler 5.50.0 (You are running the latest version, yay!)
 [app_function_identity_without_admin_privileges] Function app managed identity is not assigned Owner, Contributor, User Access Administrator, or Role Based Access Control Administrator roles - app [high]
 [app_function_latest_runtime_version] Function app uses the latest supported runtime version (~4) - app [medium]
 [app_function_not_publicly_accessible] Function app is not publicly accessible - app [high]
+[app_function_remote_debugging_disabled] Function app has remote debugging disabled - app [medium]
 [app_function_vnet_integration_enabled] Function app has Virtual Network integration enabled - app [medium]
 [app_http_logs_enabled] App Service web app has HTTP logs enabled in diagnostic settings - app [low]
 [app_minimum_tls_version_12] App Service web app has minimum TLS version set to 1.2 or 1.3 - app [medium]
 [app_register_with_identity] App Service web app has a managed identity configured - app [medium]
+[app_remote_debugging_disabled] App Service web app has remote debugging disabled - app [medium]
 [appinsights_ensure_is_configured] Subscription has at least one Application Insights resource configured - appinsights [low]
 [containerregistry_admin_user_disabled] Container Registry admin user is disabled - containerregistry [high]
 [containerregistry_not_publicly_accessible] Container Registry public network access is disabled - containerregistry [high]
@@ -52,6 +56,7 @@ Prowler 5.50.0 (You are running the latest version, yay!)
 [databricks_workspace_cmk_encryption_enabled] Databricks workspace uses a customer-managed key (CMK) for encryption at rest - databricks [high]
 [databricks_workspace_no_public_ip_enabled] Databricks workspace has secure cluster connectivity (no public IP) - databricks [medium]
 [databricks_workspace_public_network_access_disabled] Databricks workspace has public network access disabled - databricks [high]
+[databricks_workspace_uses_private_endpoint] Databricks workspace has an approved private endpoint connection - databricks [medium]
 [databricks_workspace_vnet_injection_enabled] Databricks workspace is deployed in a customer-managed VNet (VNet Injection enabled) - databricks [high]
 [defender_additional_email_configured_with_a_security_contact] Security contact has additional email addresses configured - defender [low]
 [defender_assessments_vm_endpoint_protection_installed] All virtual machines in the subscription have endpoint protection installed - defender [high]
@@ -157,6 +162,7 @@ Prowler 5.50.0 (You are running the latest version, yay!)
 [postgresql_flexible_server_log_connections_on] PostgreSQL flexible server has log_connections enabled - postgresql [medium]
 [postgresql_flexible_server_log_disconnections_on] PostgreSQL Flexible Server has disconnection logging enabled - postgresql [medium]
 [postgresql_flexible_server_log_retention_days_greater_3] PostgreSQL flexible server log_retention_days is between 4 and 7 days - postgresql [medium]
+[postgresql_flexible_server_public_network_access_disabled] PostgreSQL flexible server has public network access disabled - postgresql [medium]
 [recovery_vault_backup_policy_retention_adequate] Recovery Services backup policy has at least 30 days retention - recovery [medium]
 [recovery_vault_has_protected_items] Recovery Services vault has backup protected items configured - recovery [medium]
 [sqlserver_auditing_enabled] SQL Server has an auditing policy configured - sqlserver [high]
@@ -204,5 +210,5 @@ Prowler 5.50.0 (You are running the latest version, yay!)
 [vm_sufficient_daily_backup_retention_period] Virtual Machine has a backup policy with a daily retention period meeting the configured minimum - vm [medium]
 [vm_trusted_launch_enabled] Virtual Machine has Trusted Launch with Secure Boot and vTPM enabled - vm [medium]
 
-There are 204 available checks.
+There are 210 available checks.
 
