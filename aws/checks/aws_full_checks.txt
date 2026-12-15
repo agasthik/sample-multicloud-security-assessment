@@ -1,4 +1,4 @@
-Prowler 5.54.0
+Prowler 5.55.0
 [accessanalyzer_enabled] IAM Access Analyzer is enabled - accessanalyzer [low]
 [accessanalyzer_enabled_without_findings] IAM Access Analyzer analyzer is active and has no active findings - accessanalyzer [low]
 [account_maintain_current_contact_details] AWS account contact information is current - account [medium]

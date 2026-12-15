@@ -1,4 +1,4 @@
-Prowler 5.54.0
+Prowler 5.55.0
 [aisearch_service_not_publicly_accessible] AI Search service has public network access disabled - aisearch [high]
 [aiservices_account_diagnostic_logging_enabled] AI services account sends audit logs through a diagnostic setting - aiservices [medium]
 [aiservices_account_encrypted_with_cmk] AI services account is encrypted with a customer-managed key - aiservices [medium]
